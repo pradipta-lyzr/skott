@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  api:
+    image: 321199207327.dkr.ecr.us-east-1.amazonaws.com/skott-dev:backend
+    ports:
+      - "8005:8005" 
+    environment:
+      OPEN_AI_KEY: sk-
+      SKOTT_QUEUE_URL: https://sqs.com/321199207327/test-skott
+      AWS_SECRET_KEY: 
+      AWS_ACCESS_KEY: 
+      AGENT_FACTORY_URL: http://localhost:8000/
+      RAG_API_URL: http://localhost:8009/
+      TOOLS_API_URL: http://localhost:6060/
+      MONGO_DB_URL: mongodb://
+      QDRANT_DB_HOST: 
+      QDRANT_PORT: 
+      LYZR_SEARCH_URL: http://:6060/
+      AWS_BUCKET_NAME: lyzr-dev-skott
+      AWS_REGION: us-east-1
+    command: uvicorn main:app --host 0.0.0.0 --port 8005

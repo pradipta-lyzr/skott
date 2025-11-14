@@ -1,0 +1,400 @@
+{
+    "search_metadata": {
+        "id": "66f2a76bb57db8a72460fccc",
+        "status": "Success",
+        "json_endpoint": "https://serpapi.com/searches/402b8737243c0b61/66f2a76bb57db8a72460fccc.json",
+        "created_at": "2024-09-24 11:50:03 UTC",
+        "processed_at": "2024-09-24 11:50:03 UTC",
+        "google_url": "https://www.google.com/search?q=Why+you+should+eat+healthy&oq=Why+you+should+eat+healthy&sourceid=chrome&ie=UTF-8",
+        "raw_html_file": "https://serpapi.com/searches/402b8737243c0b61/66f2a76bb57db8a72460fccc.html",
+        "total_time_taken": 1.05
+    },
+    "search_parameters": {
+        "engine": "google",
+        "q": "Why you should eat healthy",
+        "google_domain": "google.com",
+        "device": "desktop"
+    },
+    "search_information": {
+        "query_displayed": "Why you should eat healthy",
+        "total_results": 1770000000,
+        "time_taken_displayed": 0.59,
+        "organic_results_state": "Results for exact spelling"
+    },
+    "related_questions": [
+        {
+            "question": "What are 5 benefits of healthy eating?",
+            "title": "What are the benefits?",
+            "link": "https://www.norfolk.gov.uk/article/42224/The-benefits-of-healthy-eating",
+            "list": [
+                "Having more money to spare. Even cheap takeaways or fast foods generally cost more than making your own meals.",
+                "Having more energy.",
+                "Getting better sleep.",
+                "Improved mood.",
+                "Looking better, including healthier skin, hair and nails."
+            ],
+            "displayed_link": "https://www.norfolk.gov.uk \u203a article \u203a The-benefits-of-h...",
+            "source_logo": "https://serpapi.com/searches/66f2a76bb57db8a72460fccc/images/f18262b12c4ce0bccec8a86189fe4a1cba9dc60990c0f748a1621f4e72ae2849.png",
+            "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRW9zQkNreEJTa2M1U210UGVFVkRTalJGY1UxM1pXcHlWMmhhZFRCd0xVWlRlRU0yV2xoQ1VVaENVSE5tYVY5SWN6bE5TWFYwWjNGWk9HVTNVR0ZOVEVGdVVrVnFaRUpUYlhONU5VSnRPV28yRWhkaE5tWjVXblV0Y1UwNU1tbzFUbTlRTTB4SU9HZEJkeG9pUVVaWWNrVmpjbWw1WXpZeVNrZFliR3BXTldKME5YaFhVRXRqWkZkUFl6WXhRUSIsImZjdiI6IjMiLCJlaSI6ImE2ZnladS1xTTkyajVOb1AzTEg4Z0F3IiwicWMiOiJDaHAzYUhrZ2VXOTFJSE5vYjNWc1pDQmxZWFFnYUdWaGJIUm9lUkFBZmYyeFBEOCIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgNSBiZW5lZml0cyBvZiBoZWFsdGh5IGVhdGluZz8iLCJsayI6IkdpVjNhR0YwSUdGeVpTQTFJR0psYm1WbWFYUnpJRzltSUdobFlXeDBhSGtnWldGMGFXNW4iLCJicyI6ImMtTUs0VklMejBnc1VVZ3NTbFV3VlVoS3pVdE55eXdwVnNoUFU4aElUY3dweWFoVVNFMHN5Y3hMdDVmWXBHZWtMcVZhVG94aUxqOHU1WEFnTDdNWUtnQ1hMODVYeU13dHlDOHFTY3dyc1pkNEhHaWtJcVZVVGxBbFZ4cVhBZHlWSlJtcENvWUdLTFlud25YbFpLYWxGcGRVNXFUYVM4d0pNTktYMGkzSG93MURFNWNibHhMVTNaa2xDT3NWU3ZLQi1tREs3U1VhZFl4a3BhUmgwc21wSUxPU1VwRWNMOEFJQUEiLCJpZCI6ImZjXzEifQ==",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRW9zQkNreEJTa2M1U210UGVFVkRTalJGY1UxM1pXcHlWMmhhZFRCd0xVWlRlRU0yV2xoQ1VVaENVSE5tYVY5SWN6bE5TWFYwWjNGWk9HVTNVR0ZOVEVGdVVrVnFaRUpUYlhONU5VSnRPV28yRWhkaE5tWjVXblV0Y1UwNU1tbzFUbTlRTTB4SU9HZEJkeG9pUVVaWWNrVmpjbWw1WXpZeVNrZFliR3BXTldKME5YaFhVRXRqWkZkUFl6WXhRUSIsImZjdiI6IjMiLCJlaSI6ImE2ZnladS1xTTkyajVOb1AzTEg4Z0F3IiwicWMiOiJDaHAzYUhrZ2VXOTFJSE5vYjNWc1pDQmxZWFFnYUdWaGJIUm9lUkFBZmYyeFBEOCIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgNSBiZW5lZml0cyBvZiBoZWFsdGh5IGVhdGluZz8iLCJsayI6IkdpVjNhR0YwSUdGeVpTQTFJR0psYm1WbWFYUnpJRzltSUdobFlXeDBhSGtnWldGMGFXNW4iLCJicyI6ImMtTUs0VklMejBnc1VVZ3NTbFV3VlVoS3pVdE55eXdwVnNoUFU4aElUY3dweWFoVVNFMHN5Y3hMdDVmWXBHZWtMcVZhVG94aUxqOHU1WEFnTDdNWUtnQ1hMODVYeU13dHlDOHFTY3dyc1pkNEhHaWtJcVZVVGxBbFZ4cVhBZHlWSlJtcENvWUdLTFlud25YbFpLYWxGcGRVNXFUYVM4d0pNTktYMGkzSG93MURFNWNibHhMVTNaa2xDT3NWU3ZLQi1tREs3U1VhZFl4a3BhUmgwc21wSUxPU1VwRWNMOEFJQUEiLCJpZCI6ImZjXzEifQ%3D%3D"
+        },
+        {
+            "question": "Why is eating healthy so important?",
+            "snippet": "Eating healthy provides the necessary nutrients that your body needs to create new cells, clear out toxins and to simply function every day! Eating healthy now can help prevent future diseases such as diabetes and cancer. You will have more energy and be more alert.",
+            "title": "Why Eat Healthy? | Sutter Health",
+            "link": "https://www.sutterhealth.org/health/preteens/nutrition-healthy-weight/why-eat-healthy#:~:text=Eating%20healthy%20provides%20the%20necessary,energy%20and%20be%20more%20alert.",
+            "displayed_link": "https://www.sutterhealth.org \u203a nutrition-healthy-weight",
+            "source_logo": "https://serpapi.com/searches/66f2a76bb57db8a72460fccc/images/f18262b12c4ce0bccec8a86189fe4a1c5df8286fe9ab26325ff682456d34c40a.png",
+            "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRW9zQkNreEJTa2M1U210UGVFVkRTalJGY1UxM1pXcHlWMmhhZFRCd0xVWlRlRU0yV2xoQ1VVaENVSE5tYVY5SWN6bE5TWFYwWjNGWk9HVTNVR0ZOVEVGdVVrVnFaRUpUYlhONU5VSnRPV28yRWhkaE5tWjVXblV0Y1UwNU1tbzFUbTlRTTB4SU9HZEJkeG9pUVVaWWNrVmpjbWw1WXpZeVNrZFliR3BXTldKME5YaFhVRXRqWkZkUFl6WXhRUSIsImZjdiI6IjMiLCJlaSI6ImE2ZnladS1xTTkyajVOb1AzTEg4Z0F3IiwicWMiOiJDaHAzYUhrZ2VXOTFJSE5vYjNWc1pDQmxZWFFnYUdWaGJIUm9lUkFBZmYyeFBEOCIsInF1ZXN0aW9uIjoiV2h5IGlzIGVhdGluZyBoZWFsdGh5IHNvIGltcG9ydGFudD8iLCJsayI6IkdpSjNhSGtnYVhNZ1pXRjBhVzVuSUdobFlXeDBhSGtnYzI4Z2FXMXdiM0owWVc1MCIsImJzIjoiYy1NSzRWSUx6MGdzVVVnc1NsVXdWVWhLelV0Tnl5d3BWc2hQVThoSVRjd3B5YWhVU0Uwc3ljeEx0NWZZcEdla0xxVmFUb3hpTGo4dTVYQWdMN01ZS2dDWEw4NVh5TXd0eUM4cVNjd3JzWmQ0SEdpa0lxVlVUbEFsVnhxWEFkeVZKUm1wQ29ZR0tMWW53blhsWkthbEZwZFU1cVRhUzh3Sk1OS1gwaTNIb3cxREU1Y2JseExVM1prbENPc1ZTdktCLW1ESzdTVWFkWXhrcGFSaDBzbXBJTE9TVXBFY0w4QUlBQSIsImlkIjoiZmNfMSJ9",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRW9zQkNreEJTa2M1U210UGVFVkRTalJGY1UxM1pXcHlWMmhhZFRCd0xVWlRlRU0yV2xoQ1VVaENVSE5tYVY5SWN6bE5TWFYwWjNGWk9HVTNVR0ZOVEVGdVVrVnFaRUpUYlhONU5VSnRPV28yRWhkaE5tWjVXblV0Y1UwNU1tbzFUbTlRTTB4SU9HZEJkeG9pUVVaWWNrVmpjbWw1WXpZeVNrZFliR3BXTldKME5YaFhVRXRqWkZkUFl6WXhRUSIsImZjdiI6IjMiLCJlaSI6ImE2ZnladS1xTTkyajVOb1AzTEg4Z0F3IiwicWMiOiJDaHAzYUhrZ2VXOTFJSE5vYjNWc1pDQmxZWFFnYUdWaGJIUm9lUkFBZmYyeFBEOCIsInF1ZXN0aW9uIjoiV2h5IGlzIGVhdGluZyBoZWFsdGh5IHNvIGltcG9ydGFudD8iLCJsayI6IkdpSjNhSGtnYVhNZ1pXRjBhVzVuSUdobFlXeDBhSGtnYzI4Z2FXMXdiM0owWVc1MCIsImJzIjoiYy1NSzRWSUx6MGdzVVVnc1NsVXdWVWhLelV0Tnl5d3BWc2hQVThoSVRjd3B5YWhVU0Uwc3ljeEx0NWZZcEdla0xxVmFUb3hpTGo4dTVYQWdMN01ZS2dDWEw4NVh5TXd0eUM4cVNjd3JzWmQ0SEdpa0lxVlVUbEFsVnhxWEFkeVZKUm1wQ29ZR0tMWW53blhsWkthbEZwZFU1cVRhUzh3Sk1OS1gwaTNIb3cxREU1Y2JseExVM1prbENPc1ZTdktCLW1ESzdTVWFkWXhrcGFSaDBzbXBJTE9TVXBFY0w4QUlBQSIsImlkIjoiZmNfMSJ9"
+        },
+        {
+            "question": "What are the 10 benefits of a healthy lifestyle?",
+            "title": "What Are 10 Benefits of Being Healthy?",
+            "date": "Dec 14, 2021",
+            "link": "https://genv.org/10-benefits-of-a-healthy-lifestyle/",
+            "list": [
+                "Prevents Disease. ... ",
+                "Saves Money. ... ",
+                "Lengthens Lifespan. ... ",
+                "Is Good For The Environment. ... ",
+                "More Life-force Energy. ... ",
+                "Improved Memory. ... ",
+                "Getting a Good Night's Sleep. ... ",
+                "Clears Up Bad Skin."
+            ],
+            "displayed_link": "https://genv.org \u203a 10-benefits-of-a-healthy-lifestyle",
+            "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvsVdRQkduXZo3-E2F7Jml7dBxENr3_jVV7jT7TLUiyA&s",
+            "source_logo": "https://serpapi.com/searches/66f2a76bb57db8a72460fccc/images/f18262b12c4ce0bccec8a86189fe4a1cf462f2ad71dbc9694e98e6587f88e1fe.png",
+            "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRW9zQkNreEJTa2M1U210UGVFVkRTalJGY1UxM1pXcHlWMmhhZFRCd0xVWlRlRU0yV2xoQ1VVaENVSE5tYVY5SWN6bE5TWFYwWjNGWk9HVTNVR0ZOVEVGdVVrVnFaRUpUYlhONU5VSnRPV28yRWhkaE5tWjVXblV0Y1UwNU1tbzFUbTlRTTB4SU9HZEJkeG9pUVVaWWNrVmpjbWw1WXpZeVNrZFliR3BXTldKME5YaFhVRXRqWkZkUFl6WXhRUSIsImZjdiI6IjMiLCJlaSI6ImE2ZnladS1xTTkyajVOb1AzTEg4Z0F3IiwicWMiOiJDaHAzYUhrZ2VXOTFJSE5vYjNWc1pDQmxZWFFnYUdWaGJIUm9lUkFBZmYyeFBEOCIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIDEwIGJlbmVmaXRzIG9mIGEgaGVhbHRoeSBsaWZlc3R5bGU/IiwibGsiOiJHaTEzYUdGMElHRnlaU0IwYUdVZ01UQWdZbVZ1WldacGRITWdiMllnYUdWaGJIUm9lU0JzYVdabGMzUjViR1UiLCJicyI6ImMtTUs0VklMejBnc1VVZ3NTbFV3VlVoS3pVdE55eXdwVnNoUFU4aElUY3dweWFoVVNFMHN5Y3hMdDVmWXBHZWtMcVZhVG94aUxqOHU1WEFnTDdNWUtnQ1hMODVYeU13dHlDOHFTY3dyc1pkNEhHaWtJcVZVVGxBbFZ4cVhBZHlWSlJtcENvWUdLTFlud25YbFpLYWxGcGRVNXFUYVM4d0pNTktYMGkzSG93MURFNWNibHhMVTNaa2xDT3NWU3ZLQi1tREs3U1VhZFl4a3BhUmgwc21wSUxPU1VwRWNMOEFJQUEiLCJpZCI6ImZjXzEifQ==",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRW9zQkNreEJTa2M1U210UGVFVkRTalJGY1UxM1pXcHlWMmhhZFRCd0xVWlRlRU0yV2xoQ1VVaENVSE5tYVY5SWN6bE5TWFYwWjNGWk9HVTNVR0ZOVEVGdVVrVnFaRUpUYlhONU5VSnRPV28yRWhkaE5tWjVXblV0Y1UwNU1tbzFUbTlRTTB4SU9HZEJkeG9pUVVaWWNrVmpjbWw1WXpZeVNrZFliR3BXTldKME5YaFhVRXRqWkZkUFl6WXhRUSIsImZjdiI6IjMiLCJlaSI6ImE2ZnladS1xTTkyajVOb1AzTEg4Z0F3IiwicWMiOiJDaHAzYUhrZ2VXOTFJSE5vYjNWc1pDQmxZWFFnYUdWaGJIUm9lUkFBZmYyeFBEOCIsInF1ZXN0aW9uIjoiV2hhdCBhcmUgdGhlIDEwIGJlbmVmaXRzIG9mIGEgaGVhbHRoeSBsaWZlc3R5bGU%2FIiwibGsiOiJHaTEzYUdGMElHRnlaU0IwYUdVZ01UQWdZbVZ1WldacGRITWdiMllnYUdWaGJIUm9lU0JzYVdabGMzUjViR1UiLCJicyI6ImMtTUs0VklMejBnc1VVZ3NTbFV3VlVoS3pVdE55eXdwVnNoUFU4aElUY3dweWFoVVNFMHN5Y3hMdDVmWXBHZWtMcVZhVG94aUxqOHU1WEFnTDdNWUtnQ1hMODVYeU13dHlDOHFTY3dyc1pkNEhHaWtJcVZVVGxBbFZ4cVhBZHlWSlJtcENvWUdLTFlud25YbFpLYWxGcGRVNXFUYVM4d0pNTktYMGkzSG93MURFNWNibHhMVTNaa2xDT3NWU3ZLQi1tREs3U1VhZFl4a3BhUmgwc21wSUxPU1VwRWNMOEFJQUEiLCJpZCI6ImZjXzEifQ%3D%3D"
+        },
+        {
+            "question": "Why is it important to be healthy?",
+            "snippet": "Being healthy should be part of your overall lifestyle. Living a healthy lifestyle can help prevent chronic diseases and long-term illnesses. Feeling good about yourself and taking care of your health are important for your self-esteem and self-image. Maintain a healthy lifestyle by doing what is right for your body.",
+            "title": "Maintaining a Healthy Lifestyle | the Foundation for PN",
+            "link": "https://www.foundationforpn.org/living-well/lifestyle/#:~:text=Being%20healthy%20should%20be%20part,is%20right%20for%20your%20body.",
+            "displayed_link": "https://www.foundationforpn.org \u203a living-well \u203a lifestyle",
+            "source_logo": "https://serpapi.com/searches/66f2a76bb57db8a72460fccc/images/f18262b12c4ce0bccec8a86189fe4a1cde188d615c9221f4779a2a1038abd0f4.jpeg",
+            "next_page_token": "eyJvbnMiOiIxMDA0MSIsImZjIjoiRW9zQkNreEJTa2M1U210UGVFVkRTalJGY1UxM1pXcHlWMmhhZFRCd0xVWlRlRU0yV2xoQ1VVaENVSE5tYVY5SWN6bE5TWFYwWjNGWk9HVTNVR0ZOVEVGdVVrVnFaRUpUYlhONU5VSnRPV28yRWhkaE5tWjVXblV0Y1UwNU1tbzFUbTlRTTB4SU9HZEJkeG9pUVVaWWNrVmpjbWw1WXpZeVNrZFliR3BXTldKME5YaFhVRXRqWkZkUFl6WXhRUSIsImZjdiI6IjMiLCJlaSI6ImE2ZnladS1xTTkyajVOb1AzTEg4Z0F3IiwicWMiOiJDaHAzYUhrZ2VXOTFJSE5vYjNWc1pDQmxZWFFnYUdWaGJIUm9lUkFBZmYyeFBEOCIsInF1ZXN0aW9uIjoiV2h5IGlzIGl0IGltcG9ydGFudCB0byBiZSBoZWFsdGh5PyIsImxrIjoiR2h0cGJYQnZjblJoYm1ObElHOW1JR0psYVc1bklHaGxZV3gwYUhrIiwiYnMiOiJjLU1LNFZJTHowZ3NVVWdzU2xVd1ZVaEt6VXROeXl3cFZzaFBVOGhJVGN3cHlhaFVTRTBzeWN4THQ1ZllwR2VrTHFWYVRveGlMajh1NVhBZ0w3TVlLZ0NYTDg1WHlNd3R5QzhxU2N3cnNaZDRIR2lrSXFWVVRsQWxWeHFYQWR5VkpSbXBDb1lHS0xZbnduWGxaS2FsRnBkVTVxVGFTOHdKTU5LWDBpM0hvdzFERTVjYmx4TFUzWmtsQ09zVlN2S0ItbURLN1NVYWRZeGtwYVJoMHNtcElMT1NVcEVjTDhBSUFBIiwiaWQiOiJmY18xIn0=",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google_related_questions&google_domain=google.com&next_page_token=eyJvbnMiOiIxMDA0MSIsImZjIjoiRW9zQkNreEJTa2M1U210UGVFVkRTalJGY1UxM1pXcHlWMmhhZFRCd0xVWlRlRU0yV2xoQ1VVaENVSE5tYVY5SWN6bE5TWFYwWjNGWk9HVTNVR0ZOVEVGdVVrVnFaRUpUYlhONU5VSnRPV28yRWhkaE5tWjVXblV0Y1UwNU1tbzFUbTlRTTB4SU9HZEJkeG9pUVVaWWNrVmpjbWw1WXpZeVNrZFliR3BXTldKME5YaFhVRXRqWkZkUFl6WXhRUSIsImZjdiI6IjMiLCJlaSI6ImE2ZnladS1xTTkyajVOb1AzTEg4Z0F3IiwicWMiOiJDaHAzYUhrZ2VXOTFJSE5vYjNWc1pDQmxZWFFnYUdWaGJIUm9lUkFBZmYyeFBEOCIsInF1ZXN0aW9uIjoiV2h5IGlzIGl0IGltcG9ydGFudCB0byBiZSBoZWFsdGh5PyIsImxrIjoiR2h0cGJYQnZjblJoYm1ObElHOW1JR0psYVc1bklHaGxZV3gwYUhrIiwiYnMiOiJjLU1LNFZJTHowZ3NVVWdzU2xVd1ZVaEt6VXROeXl3cFZzaFBVOGhJVGN3cHlhaFVTRTBzeWN4THQ1ZllwR2VrTHFWYVRveGlMajh1NVhBZ0w3TVlLZ0NYTDg1WHlNd3R5QzhxU2N3cnNaZDRIR2lrSXFWVVRsQWxWeHFYQWR5VkpSbXBDb1lHS0xZbnduWGxaS2FsRnBkVTVxVGFTOHdKTU5LWDBpM0hvdzFERTVjYmx4TFUzWmtsQ09zVlN2S0ItbURLN1NVYWRZeGtwYVJoMHNtcElMT1NVcEVjTDhBSUFBIiwiaWQiOiJmY18xIn0%3D"
+        }
+    ],
+    "answer_box": {
+        "type": "organic_result",
+        "title": "Healthy diet - World Health Organization (WHO)",
+        "link": "https://www.who.int/initiatives/behealthy/healthy-diet#:~:text=A%20healthy%20diet%20is%20essential,are%20essential%20for%20healthy%20diet.",
+        "displayed_link": "https://www.who.int \u203a Initiatives \u203a Be healthy be mobile",
+        "snippet": "A healthy diet is essential for good health and nutrition. It protects you against many chronic noncommunicable diseases, such as heart disease, diabetes and cancer. Eating a variety of foods and consuming less salt, sugars and saturated and industrially-produced trans-fats, are essential for healthy diet.",
+        "snippet_highlighted_words": [
+            "It protects you against many chronic noncommunicable diseases, such as heart disease, diabetes and cancer"
+        ],
+        "favicon": "https://serpapi.com/searches/66f2a76bb57db8a72460fccc/images/48f34eac8a9c7e8ec47688e16381f67aa07fde9c47b578ba.png",
+        "source": "World Health Organization (WHO)",
+        "thumbnail": "https://serpapi.com/searches/66f2a76bb57db8a72460fccc/images/48f34eac8a9c7e8efd90aa6e088a1152c7a067aa5969a3df.jpeg"
+    },
+    "organic_results": [
+        {
+            "position": 1,
+            "title": "Benefits of eating healthy: Heart health, better mood, and ...",
+            "link": "https://www.medicalnewstoday.com/articles/322268",
+            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.medicalnewstoday.com/articles/322268&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQFnoECBgQAQ&usg=AOvVaw0TtoRE3LIpBUDF9Zvxm-LR",
+            "displayed_link": "https://www.medicalnewstoday.com \u203a articles",
+            "favicon": "https://serpapi.com/searches/66f2a76bb57db8a72460fccc/images/766928541938b08fb6c1c92e1b6ad8108fd45fd9329d97f74bdc133542b88a9f.png",
+            "snippet": "Following a healthy diet has many benefits, including building strong bones, protecting the heart, preventing disease, and boosting mood.",
+            "snippet_highlighted_words": [
+                "building strong bones, protecting the heart, preventing disease, and boosting mood"
+            ],
+            "source": "MedicalNewsToday"
+        },
+        {
+            "position": 2,
+            "title": "Why Eat Healthy?",
+            "link": "https://www.sutterhealth.org/health/preteens/nutrition-healthy-weight/why-eat-healthy",
+            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.sutterhealth.org/health/preteens/nutrition-healthy-weight/why-eat-healthy&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQFnoECBkQAQ&usg=AOvVaw0R5YInyVRMLAdaJ1wJoZw5",
+            "displayed_link": "https://www.sutterhealth.org \u203a nutrition-healthy-weight",
+            "favicon": "https://serpapi.com/searches/66f2a76bb57db8a72460fccc/images/766928541938b08fb6c1c92e1b6ad810d17cb483becb1335ebeb23a69daa2d22.png",
+            "snippet": "Eating healthy provides the necessary nutrients that your body needs to create new cells, clear out toxins and to simply function every day! Eating healthy now ...",
+            "snippet_highlighted_words": [
+                "provides the necessary nutrients that your body needs"
+            ],
+            "source": "Sutter Health"
+        },
+        {
+            "position": 3,
+            "title": "Maintaining a Healthy Diet and Eating Better | AgLab - USDA",
+            "link": "https://aglab.ars.usda.gov/the-nutrition-corner/maintaining-a-healthy-diet-and-eating-better",
+            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://aglab.ars.usda.gov/the-nutrition-corner/maintaining-a-healthy-diet-and-eating-better&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQFnoECDsQAQ&usg=AOvVaw2wT0V7RdXqQxHspaC--VtU",
+            "displayed_link": "https://aglab.ars.usda.gov \u203a the-nutrition-corner \u203a mainta...",
+            "snippet": "Your nutrition and what you eat can help with prevention of heart disease, type 2 diabetes, osteoporosis, and certain cancers. If you have already been ...",
+            "snippet_highlighted_words": [
+                "you eat",
+                "you"
+            ],
+            "source": "USDA (.gov)"
+        },
+        {
+            "position": 4,
+            "title": "Keep Active & Eat Healthy to Improve Well-being & Feel Great",
+            "link": "https://www.niddk.nih.gov/health-information/weight-management/keep-active-eat-healthy-feel-great",
+            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.niddk.nih.gov/health-information/weight-management/keep-active-eat-healthy-feel-great&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQFnoECDoQAQ&usg=AOvVaw31EMVn2A1lUfK_BDREMeuD",
+            "displayed_link": "https://www.niddk.nih.gov \u203a ... \u203a Weight Management",
+            "favicon": "https://serpapi.com/searches/66f2a76bb57db8a72460fccc/images/766928541938b08fb6c1c92e1b6ad8104040741bac9dbbc8d3df86ecc3723304.png",
+            "snippet": "Eating foods that are good for you and staying physically active may help you reach and maintain a healthy weight and improve how you feel.",
+            "snippet_highlighted_words": [
+                "may help you reach and maintain a healthy weight"
+            ],
+            "source": "National Institutes of Health (NIH) (.gov)"
+        },
+        {
+            "position": 5,
+            "title": "Healthy eating and diet",
+            "link": "https://www.betterhealth.vic.gov.au/health/healthyliving/healthy-eating",
+            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.betterhealth.vic.gov.au/health/healthyliving/healthy-eating&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQFnoECDgQAQ&usg=AOvVaw2LFZxSlkrTi2CGlJmaEmMO",
+            "displayed_link": "https://www.betterhealth.vic.gov.au \u203a healthyliving \u203a he...",
+            "favicon": "https://serpapi.com/searches/66f2a76bb57db8a72460fccc/images/766928541938b08fb6c1c92e1b6ad810b418a690f30f2d690f8de041c74d12a5.png",
+            "snippet": "Eating a wide variety of healthy foods helps to keep you in good health and protects you against chronic disease. Eating a well-balanced diet means eating a ...",
+            "snippet_highlighted_words": [
+                "helps to keep you in good health"
+            ],
+            "source": "Better Health Channel"
+        },
+        {
+            "position": 6,
+            "title": "Why Is Healthy Eating Important? Benefits & Tips To Eat Well",
+            "link": "https://www.echelon.health/why-is-eating-healthy-important/",
+            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.echelon.health/why-is-eating-healthy-important/&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQFnoECDkQAQ&usg=AOvVaw2oQ3ZaMi_ijUluTPRnQ0FQ",
+            "displayed_link": "https://www.echelon.health \u203a why-is-eating-healthy-imp...",
+            "favicon": "https://serpapi.com/searches/66f2a76bb57db8a72460fccc/images/766928541938b08fb6c1c92e1b6ad810702f7beffa58c511dbe2b80babbd7438.png",
+            "snippet": "Lower your risk of chronic health conditions, such as heart disease, type 2 diabetes, and some cancers \u00b7 Support immune function \u00b7 Help the digestive system ...",
+            "snippet_highlighted_words": [
+                "Lower your risk of chronic health conditions"
+            ],
+            "source": "Echelon Health"
+        },
+        {
+            "position": 7,
+            "title": "10 Reasons Doctors Talk About The Need For Good ...",
+            "link": "https://www.unitypoint.org/news-and-articles/10-reasons-doctors-talk-about-the-need-for-good-nutrition-diets",
+            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.unitypoint.org/news-and-articles/10-reasons-doctors-talk-about-the-need-for-good-nutrition-diets&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQFnoECD8QAQ&usg=AOvVaw2dDned3Gmb-m9wZkmsKaFp",
+            "displayed_link": "https://www.unitypoint.org \u203a news-and-articles \u203a 10-reas...",
+            "favicon": "https://serpapi.com/searches/66f2a76bb57db8a72460fccc/images/766928541938b08fb6c1c92e1b6ad81006d1ac16001ea9cdaa29e97fe749ad4e.png",
+            "snippet": "A healthy diet prevents malnutrition and protects from diseases like obesity, heart disease, diabetes, cancer and stroke.",
+            "snippet_highlighted_words": [
+                "healthy"
+            ],
+            "source": "UnityPoint Health"
+        },
+        {
+            "position": 8,
+            "title": "Nutrition",
+            "link": "https://www.health.harvard.edu/topics/nutrition",
+            "redirect_link": "https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.health.harvard.edu/topics/nutrition&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQFnoECEAQAQ&usg=AOvVaw1p7x9ji_3dw62YqCv8WGl_",
+            "displayed_link": "https://www.health.harvard.edu \u203a topics \u203a nutrition",
+            "favicon": "https://serpapi.com/searches/66f2a76bb57db8a72460fccc/images/766928541938b08fb6c1c92e1b6ad8103c13169d47a8681e4d5ea0314879c6b5.png",
+            "snippet": "Proper nutrition helps keep energy levels up and protects against many age-related illnesses and diseases like heart disease, cancer, and diabetes.",
+            "snippet_highlighted_words": [
+                "Proper nutrition helps keep energy levels up"
+            ],
+            "source": "Harvard University"
+        }
+    ],
+    "filters": [
+        {
+            "name": "During pregnancy",
+            "parameters": {
+                "uds": "ADvngMjcH0KdF7qGWtwTBrP0nt7dyp0_wBvX-YosSNW2V1Nt5DB9AEvHkXgmSliRevHX6DCiEGMJfBl_5EQC32rrEO2v4y2qn2-Tw231UNju6lAYr8NtfADD6DlVu36AtKELNqPASrWCpNaXlTH6OLJhmpS2C1hrz28VahLCTASqW490x1wzY_9mTSIUK4aq2A0x08pFVE4m",
+                "q": "Why should you eat healthy during pregnancy?"
+            },
+            "link": "https://www.google.com/search?sca_esv=2a83cd2c2809a61f&sca_upv=1&q=Why+should+you+eat+healthy+during+pregnancy%3F&uds=ADvngMjcH0KdF7qGWtwTBrP0nt7dyp0_wBvX-YosSNW2V1Nt5DB9AEvHkXgmSliRevHX6DCiEGMJfBl_5EQC32rrEO2v4y2qn2-Tw231UNju6lAYr8NtfADD6DlVu36AtKELNqPASrWCpNaXlTH6OLJhmpS2C1hrz28VahLCTASqW490x1wzY_9mTSIUK4aq2A0x08pFVE4m&sa=X&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQxKsJegQIEBAB&ictx=0",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Why+should+you+eat+healthy+during+pregnancy%3F&uds=ADvngMjcH0KdF7qGWtwTBrP0nt7dyp0_wBvX-YosSNW2V1Nt5DB9AEvHkXgmSliRevHX6DCiEGMJfBl_5EQC32rrEO2v4y2qn2-Tw231UNju6lAYr8NtfADD6DlVu36AtKELNqPASrWCpNaXlTH6OLJhmpS2C1hrz28VahLCTASqW490x1wzY_9mTSIUK4aq2A0x08pFVE4m"
+        },
+        {
+            "name": "Kids",
+            "parameters": {
+                "uds": "ADvngMjcH0KdF7qGWtwTBrP0nt7dIWrK_48v1T90KhIAhdhQxkpkBBUx9sycd412K0Gv2Umrfheh6fOU4ZrcQekv24TyogSaUZ-3DuniOF0o5bZzjCmeAy_PaYPTBpPaB7vMx-aeX2h7cw4HNenDje8tsvyxxFgcieB0dyS0qC8z2wR-FNtsBNQ",
+                "q": "Why should kids eat healthy?"
+            },
+            "link": "https://www.google.com/search?sca_esv=2a83cd2c2809a61f&sca_upv=1&q=Why+should+kids+eat+healthy%3F&uds=ADvngMjcH0KdF7qGWtwTBrP0nt7dIWrK_48v1T90KhIAhdhQxkpkBBUx9sycd412K0Gv2Umrfheh6fOU4ZrcQekv24TyogSaUZ-3DuniOF0o5bZzjCmeAy_PaYPTBpPaB7vMx-aeX2h7cw4HNenDje8tsvyxxFgcieB0dyS0qC8z2wR-FNtsBNQ&sa=X&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQxKsJegQIDhAB&ictx=0",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Why+should+kids+eat+healthy%3F&uds=ADvngMjcH0KdF7qGWtwTBrP0nt7dIWrK_48v1T90KhIAhdhQxkpkBBUx9sycd412K0Gv2Umrfheh6fOU4ZrcQekv24TyogSaUZ-3DuniOF0o5bZzjCmeAy_PaYPTBpPaB7vMx-aeX2h7cw4HNenDje8tsvyxxFgcieB0dyS0qC8z2wR-FNtsBNQ"
+        },
+        {
+            "name": "Breakfast",
+            "parameters": {
+                "uds": "ADvngMjcH0KdF7qGWtwTBrP0nt7dXTqSZ1Py6IalpEm874LJKSd2WP5U4Uu4o4XlYm0FCQrwf8nAuAMVZK4wMCFWyIU66w_G2Tu8s7Y_SIlGVoGzjSNig4XN-YgS_z7S8MxEVLNXA6y2z0qBuHkJ5_yv9lM8rTbCnHnjkwJIque4PPGkh1bEdPjMQhS-89XgZoKp8OWkQ5li",
+                "q": "Why should we eat healthy breakfast?"
+            },
+            "link": "https://www.google.com/search?sca_esv=2a83cd2c2809a61f&sca_upv=1&q=Why+should+we+eat+healthy+breakfast%3F&uds=ADvngMjcH0KdF7qGWtwTBrP0nt7dXTqSZ1Py6IalpEm874LJKSd2WP5U4Uu4o4XlYm0FCQrwf8nAuAMVZK4wMCFWyIU66w_G2Tu8s7Y_SIlGVoGzjSNig4XN-YgS_z7S8MxEVLNXA6y2z0qBuHkJ5_yv9lM8rTbCnHnjkwJIque4PPGkh1bEdPjMQhS-89XgZoKp8OWkQ5li&sa=X&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQxKsJegQIDxAB&ictx=0",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Why+should+we+eat+healthy+breakfast%3F&uds=ADvngMjcH0KdF7qGWtwTBrP0nt7dXTqSZ1Py6IalpEm874LJKSd2WP5U4Uu4o4XlYm0FCQrwf8nAuAMVZK4wMCFWyIU66w_G2Tu8s7Y_SIlGVoGzjSNig4XN-YgS_z7S8MxEVLNXA6y2z0qBuHkJ5_yv9lM8rTbCnHnjkwJIque4PPGkh1bEdPjMQhS-89XgZoKp8OWkQ5li"
+        },
+        {
+            "name": "Fats",
+            "parameters": {
+                "uds": "ADvngMjcH0KdF7qGWtwTBrP0nt7dpPOZKgCWRcuRyz_sceafMZWh7LrHpK3wW2abq2XNvCxPsU4X3Ar3KxiidgZFiu9mWN6Q-v0XMFCOlu_CYpc2o18exNIFqXnHiTAyIZSFD8HPL7Bh-hEgUCCoOQRXc6gEs5DOlM7e8AUqghCla2gRfinhmw8",
+                "q": "Why should you eat healthy fats?"
+            },
+            "link": "https://www.google.com/search?sca_esv=2a83cd2c2809a61f&sca_upv=1&q=Why+should+you+eat+healthy+fats%3F&uds=ADvngMjcH0KdF7qGWtwTBrP0nt7dpPOZKgCWRcuRyz_sceafMZWh7LrHpK3wW2abq2XNvCxPsU4X3Ar3KxiidgZFiu9mWN6Q-v0XMFCOlu_CYpc2o18exNIFqXnHiTAyIZSFD8HPL7Bh-hEgUCCoOQRXc6gEs5DOlM7e8AUqghCla2gRfinhmw8&sa=X&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQxKsJegQIDRAB&ictx=0",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Why+should+you+eat+healthy+fats%3F&uds=ADvngMjcH0KdF7qGWtwTBrP0nt7dpPOZKgCWRcuRyz_sceafMZWh7LrHpK3wW2abq2XNvCxPsU4X3Ar3KxiidgZFiu9mWN6Q-v0XMFCOlu_CYpc2o18exNIFqXnHiTAyIZSFD8HPL7Bh-hEgUCCoOQRXc6gEs5DOlM7e8AUqghCla2gRfinhmw8"
+        },
+        {
+            "name": "Food for Class 3",
+            "parameters": {
+                "uds": "ADvngMjcH0KdF7qGWtwTBrP0nt7d4zGKWJJ-nx3sMnUBYbqQWt7a33aHqjn16PBEA2hjmaO_W5RHwobaZJ56r6wxvyuJ_fH_cdyyy1LkERgg3cVlWyIVC4jX_7Vk4EIPmvWD-6U9n0w9fGS-0zLQ9n2UGi1idtjbq-cBQcUE4nbJDDOnkpAPBT-2HJzHuPmSYXKF0Kjqz_GH",
+                "q": "Why should we eat healthy food for Class 3"
+            },
+            "link": "https://www.google.com/search?sca_esv=2a83cd2c2809a61f&sca_upv=1&q=Why+should+we+eat+healthy+food+for+Class+3&uds=ADvngMjcH0KdF7qGWtwTBrP0nt7d4zGKWJJ-nx3sMnUBYbqQWt7a33aHqjn16PBEA2hjmaO_W5RHwobaZJ56r6wxvyuJ_fH_cdyyy1LkERgg3cVlWyIVC4jX_7Vk4EIPmvWD-6U9n0w9fGS-0zLQ9n2UGi1idtjbq-cBQcUE4nbJDDOnkpAPBT-2HJzHuPmSYXKF0Kjqz_GH&sa=X&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQxKsJegQICxAB&ictx=0",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Why+should+we+eat+healthy+food+for+Class+3&uds=ADvngMjcH0KdF7qGWtwTBrP0nt7d4zGKWJJ-nx3sMnUBYbqQWt7a33aHqjn16PBEA2hjmaO_W5RHwobaZJ56r6wxvyuJ_fH_cdyyy1LkERgg3cVlWyIVC4jX_7Vk4EIPmvWD-6U9n0w9fGS-0zLQ9n2UGi1idtjbq-cBQcUE4nbJDDOnkpAPBT-2HJzHuPmSYXKF0Kjqz_GH"
+        },
+        {
+            "name": "Snacks",
+            "parameters": {
+                "uds": "ADvngMjcH0KdF7qGWtwTBrP0nt7drlQNXJ_q6WhUnfcnlFQAOb3q-ulrcT-1fZbCV7LYyt1gk_rmqyiKSiMfA4gkoewV_n1-puCB3wwZxSJG_UchHtzIx5l5pYic3PosMWR4HtADXRy8FSMG5kcTpamI1O76wyidNQio9s1aPJ9sOV3GQGhOCP2z1OsXCXTAdOnX30OHwojZ",
+                "q": "Why should we eat healthy snacks?"
+            },
+            "link": "https://www.google.com/search?sca_esv=2a83cd2c2809a61f&sca_upv=1&q=Why+should+we+eat+healthy+snacks%3F&uds=ADvngMjcH0KdF7qGWtwTBrP0nt7drlQNXJ_q6WhUnfcnlFQAOb3q-ulrcT-1fZbCV7LYyt1gk_rmqyiKSiMfA4gkoewV_n1-puCB3wwZxSJG_UchHtzIx5l5pYic3PosMWR4HtADXRy8FSMG5kcTpamI1O76wyidNQio9s1aPJ9sOV3GQGhOCP2z1OsXCXTAdOnX30OHwojZ&sa=X&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQxKsJegQIWBAB&ictx=0",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Why+should+we+eat+healthy+snacks%3F&uds=ADvngMjcH0KdF7qGWtwTBrP0nt7drlQNXJ_q6WhUnfcnlFQAOb3q-ulrcT-1fZbCV7LYyt1gk_rmqyiKSiMfA4gkoewV_n1-puCB3wwZxSJG_UchHtzIx5l5pYic3PosMWR4HtADXRy8FSMG5kcTpamI1O76wyidNQio9s1aPJ9sOV3GQGhOCP2z1OsXCXTAdOnX30OHwojZ"
+        },
+        {
+            "name": "Students",
+            "parameters": {
+                "uds": "ADvngMjcH0KdF7qGWtwTBrP0nt7dp8Yp8-Eq6A_9U9OhyE9KRfhNk60Q-zB1rqmEbrcQMcPPbOvYdX_jKc4DlpwZ925pb1noZXhxp3VtYm4H9Gqa3c70nKUtsGWbEv2KEHhSASDTeEhm2UrzT--_COvDvuVEctcC5-Imu3OXjT4DJ_i2HbQMlJYvlt3Mpb3HJkhkCN27xnsQ",
+                "q": "Why should students eat healthy?"
+            },
+            "link": "https://www.google.com/search?sca_esv=2a83cd2c2809a61f&sca_upv=1&q=Why+should+students+eat+healthy%3F&uds=ADvngMjcH0KdF7qGWtwTBrP0nt7dp8Yp8-Eq6A_9U9OhyE9KRfhNk60Q-zB1rqmEbrcQMcPPbOvYdX_jKc4DlpwZ925pb1noZXhxp3VtYm4H9Gqa3c70nKUtsGWbEv2KEHhSASDTeEhm2UrzT--_COvDvuVEctcC5-Imu3OXjT4DJ_i2HbQMlJYvlt3Mpb3HJkhkCN27xnsQ&sa=X&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQxKsJegQIWRAB&ictx=0",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Why+should+students+eat+healthy%3F&uds=ADvngMjcH0KdF7qGWtwTBrP0nt7dp8Yp8-Eq6A_9U9OhyE9KRfhNk60Q-zB1rqmEbrcQMcPPbOvYdX_jKc4DlpwZ925pb1noZXhxp3VtYm4H9Gqa3c70nKUtsGWbEv2KEHhSASDTeEhm2UrzT--_COvDvuVEctcC5-Imu3OXjT4DJ_i2HbQMlJYvlt3Mpb3HJkhkCN27xnsQ"
+        },
+        {
+            "name": "Reddit",
+            "parameters": {
+                "uds": "ADvngMjcH0KdF7qGWtwTBrP0nt7drPsd8LiiWHVFQWR1SIEQAKcV_l1WTNiq2Hr3mf6bIOOwT-juCrY6RwpAoc8PvU-ntFIXTkIyEpdAWQWxXY1Wz8Xfuz9IjZWEzfVf6rTfeOFpE9_Oe7kMujChwh4XuvTemibinYEX1UUsnzePwqVP6NvCGp3bKAD-DBIrSFF_XVwci3ao",
+                "q": "Why should I eat healthy reddit?"
+            },
+            "link": "https://www.google.com/search?sca_esv=2a83cd2c2809a61f&sca_upv=1&q=Why+should+I+eat+healthy+reddit%3F&uds=ADvngMjcH0KdF7qGWtwTBrP0nt7drPsd8LiiWHVFQWR1SIEQAKcV_l1WTNiq2Hr3mf6bIOOwT-juCrY6RwpAoc8PvU-ntFIXTkIyEpdAWQWxXY1Wz8Xfuz9IjZWEzfVf6rTfeOFpE9_Oe7kMujChwh4XuvTemibinYEX1UUsnzePwqVP6NvCGp3bKAD-DBIrSFF_XVwci3ao&sa=X&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQxKsJegQIWxAB&ictx=0",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Why+should+I+eat+healthy+reddit%3F&uds=ADvngMjcH0KdF7qGWtwTBrP0nt7drPsd8LiiWHVFQWR1SIEQAKcV_l1WTNiq2Hr3mf6bIOOwT-juCrY6RwpAoc8PvU-ntFIXTkIyEpdAWQWxXY1Wz8Xfuz9IjZWEzfVf6rTfeOFpE9_Oe7kMujChwh4XuvTemibinYEX1UUsnzePwqVP6NvCGp3bKAD-DBIrSFF_XVwci3ao"
+        },
+        {
+            "name": "Athletes",
+            "parameters": {
+                "uds": "ADvngMjcH0KdF7qGWtwTBrP0nt7dp8Yp8-Eq6A_9U9OhyE9KRfhNk60Q-zB1rqmEbrcQMcPPbOvYdX_jKc4DlpwZ925pUoQ6H3fUQn3h8ahlxU5twqI4SSw6-2VYPD1NJJ8X7DMA4M-l1ReHxdqJGW2HTaHIRs_ewtpwU6_xLz7gsgtPnqAzxhl1YTvXaM39AkbUnoUeE4sX",
+                "q": "Why should athletes eat healthy?"
+            },
+            "link": "https://www.google.com/search?sca_esv=2a83cd2c2809a61f&sca_upv=1&q=Why+should+athletes+eat+healthy%3F&uds=ADvngMjcH0KdF7qGWtwTBrP0nt7dp8Yp8-Eq6A_9U9OhyE9KRfhNk60Q-zB1rqmEbrcQMcPPbOvYdX_jKc4DlpwZ925pUoQ6H3fUQn3h8ahlxU5twqI4SSw6-2VYPD1NJJ8X7DMA4M-l1ReHxdqJGW2HTaHIRs_ewtpwU6_xLz7gsgtPnqAzxhl1YTvXaM39AkbUnoUeE4sX&sa=X&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQxKsJegQIXBAB&ictx=0",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Why+should+athletes+eat+healthy%3F&uds=ADvngMjcH0KdF7qGWtwTBrP0nt7dp8Yp8-Eq6A_9U9OhyE9KRfhNk60Q-zB1rqmEbrcQMcPPbOvYdX_jKc4DlpwZ925pUoQ6H3fUQn3h8ahlxU5twqI4SSw6-2VYPD1NJJ8X7DMA4M-l1ReHxdqJGW2HTaHIRs_ewtpwU6_xLz7gsgtPnqAzxhl1YTvXaM39AkbUnoUeE4sX"
+        }
+    ],
+    "top_stories_link": "https://www.google.com/search?q=Why+you+should+eat+healthy&sca_esv=2a83cd2c2809a61f&sca_upv=1&udm=18&sa=X&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQ8poLegQIRxAJ",
+    "top_stories_serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Why+you+should+eat+healthy",
+    "related_searches": [
+        {
+            "block_position": 1,
+            "query": "20 benefits of healthy eating",
+            "link": "https://www.google.com/search?sca_esv=2a83cd2c2809a61f&sca_upv=1&q=20+benefits+of+healthy+eating&sa=X&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQ1QJ6BAhSEAE",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=20+benefits+of+healthy+eating"
+        },
+        {
+            "block_position": 1,
+            "query": "How to eat healthy food everyday",
+            "link": "https://www.google.com/search?sca_esv=2a83cd2c2809a61f&sca_upv=1&q=How+to+eat+healthy+food+everyday&sa=X&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQ1QJ6BAhREAE",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=How+to+eat+healthy+food+everyday"
+        },
+        {
+            "block_position": 1,
+            "query": "Importance of eating healthy food Essay",
+            "link": "https://www.google.com/search?sca_esv=2a83cd2c2809a61f&sca_upv=1&q=Importance+of+eating+healthy+food+Essay&sa=X&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQ1QJ6BAhNEAE",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Importance+of+eating+healthy+food+Essay"
+        },
+        {
+            "block_position": 1,
+            "query": "How does eating healthy affect your body",
+            "link": "https://www.google.com/search?sca_esv=2a83cd2c2809a61f&sca_upv=1&q=How+does+eating+healthy+affect+your+body&sa=X&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQ1QJ6BAhIEAE",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=How+does+eating+healthy+affect+your+body"
+        },
+        {
+            "block_position": 1,
+            "query": "Benefits of healthy eating and exercise",
+            "link": "https://www.google.com/search?sca_esv=2a83cd2c2809a61f&sca_upv=1&q=Benefits+of+healthy+eating+and+exercise&sa=X&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQ1QJ6BAhCEAE",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Benefits+of+healthy+eating+and+exercise"
+        },
+        {
+            "block_position": 1,
+            "query": "Benefits of eating healthy food for students",
+            "link": "https://www.google.com/search?sca_esv=2a83cd2c2809a61f&sca_upv=1&q=Benefits+of+eating+healthy+food+for+students&sa=X&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQ1QJ6BAhBEAE",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Benefits+of+eating+healthy+food+for+students"
+        },
+        {
+            "block_position": 1,
+            "query": "Importance of healthy food paragraph",
+            "link": "https://www.google.com/search?sca_esv=2a83cd2c2809a61f&sca_upv=1&q=Importance+of+healthy+food+paragraph&sa=X&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQ1QJ6BAg-EAE",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Importance+of+healthy+food+paragraph"
+        },
+        {
+            "block_position": 1,
+            "query": "Healthy eating articles for students",
+            "link": "https://www.google.com/search?sca_esv=2a83cd2c2809a61f&sca_upv=1&q=Healthy+eating+articles+for+students&sa=X&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQ1QJ6BAg8EAE",
+            "serpapi_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Healthy+eating+articles+for+students"
+        }
+    ],
+    "discussions_and_forums": [
+        {
+            "title": "What are some of the benefits of eating healthy? Why would you choose to ...",
+            "link": "https://www.quora.com/What-are-some-of-the-benefits-of-eating-healthy-Why-would-you-choose-to-eat-healthy-foods-over-unhealthy-foods",
+            "date": "1y ago",
+            "extensions": [
+                "2 answers"
+            ],
+            "source": "Quora"
+        },
+        {
+            "title": "Why is eating healthy food important in our body?",
+            "link": "https://www.quora.com/Why-is-eating-healthy-food-important-in-our-body",
+            "date": "1y ago",
+            "extensions": [
+                "7 answers"
+            ],
+            "source": "Quora"
+        },
+        {
+            "title": "For people that eat healthy: WHY do you eat healthy when you can be ...",
+            "link": "https://www.reddit.com/r/loseit/comments/y3oin9/for_people_that_eat_healthy_why_do_you_eat/",
+            "date": "1y ago",
+            "extensions": [
+                "r/loseit",
+                "980+ comments"
+            ],
+            "source": "Reddit"
+        }
+    ],
+    "pagination": {
+        "current": 1,
+        "next": "https://www.google.com/search?q=Why+you+should+eat+healthy&sca_esv=2a83cd2c2809a61f&sca_upv=1&ei=a6fyZu-qM92j5NoP3LH8gAw&start=10&sa=N&sstk=AagrsugAWUHkc-5rPoMSD2B7i_SWARvG8mJu-psf12HGObKWABhJfpdX_MrQNlnysLiiXtmSQa-_d81d8IOTw_2crvnPn6Odr7CzwQ&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQ8NMDegQIBhAW",
+        "other_pages": {
+            "2": "https://www.google.com/search?q=Why+you+should+eat+healthy&sca_esv=2a83cd2c2809a61f&sca_upv=1&ei=a6fyZu-qM92j5NoP3LH8gAw&start=10&sa=N&sstk=AagrsugAWUHkc-5rPoMSD2B7i_SWARvG8mJu-psf12HGObKWABhJfpdX_MrQNlnysLiiXtmSQa-_d81d8IOTw_2crvnPn6Odr7CzwQ&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQ8tMDegQIBhAE",
+            "3": "https://www.google.com/search?q=Why+you+should+eat+healthy&sca_esv=2a83cd2c2809a61f&sca_upv=1&ei=a6fyZu-qM92j5NoP3LH8gAw&start=20&sa=N&sstk=AagrsugAWUHkc-5rPoMSD2B7i_SWARvG8mJu-psf12HGObKWABhJfpdX_MrQNlnysLiiXtmSQa-_d81d8IOTw_2crvnPn6Odr7CzwQ&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQ8tMDegQIBhAG",
+            "4": "https://www.google.com/search?q=Why+you+should+eat+healthy&sca_esv=2a83cd2c2809a61f&sca_upv=1&ei=a6fyZu-qM92j5NoP3LH8gAw&start=30&sa=N&sstk=AagrsugAWUHkc-5rPoMSD2B7i_SWARvG8mJu-psf12HGObKWABhJfpdX_MrQNlnysLiiXtmSQa-_d81d8IOTw_2crvnPn6Odr7CzwQ&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQ8tMDegQIBhAI",
+            "5": "https://www.google.com/search?q=Why+you+should+eat+healthy&sca_esv=2a83cd2c2809a61f&sca_upv=1&ei=a6fyZu-qM92j5NoP3LH8gAw&start=40&sa=N&sstk=AagrsugAWUHkc-5rPoMSD2B7i_SWARvG8mJu-psf12HGObKWABhJfpdX_MrQNlnysLiiXtmSQa-_d81d8IOTw_2crvnPn6Odr7CzwQ&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQ8tMDegQIBhAK",
+            "6": "https://www.google.com/search?q=Why+you+should+eat+healthy&sca_esv=2a83cd2c2809a61f&sca_upv=1&ei=a6fyZu-qM92j5NoP3LH8gAw&start=50&sa=N&sstk=AagrsugAWUHkc-5rPoMSD2B7i_SWARvG8mJu-psf12HGObKWABhJfpdX_MrQNlnysLiiXtmSQa-_d81d8IOTw_2crvnPn6Odr7CzwQ&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQ8tMDegQIBhAM",
+            "7": "https://www.google.com/search?q=Why+you+should+eat+healthy&sca_esv=2a83cd2c2809a61f&sca_upv=1&ei=a6fyZu-qM92j5NoP3LH8gAw&start=60&sa=N&sstk=AagrsugAWUHkc-5rPoMSD2B7i_SWARvG8mJu-psf12HGObKWABhJfpdX_MrQNlnysLiiXtmSQa-_d81d8IOTw_2crvnPn6Odr7CzwQ&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQ8tMDegQIBhAO",
+            "8": "https://www.google.com/search?q=Why+you+should+eat+healthy&sca_esv=2a83cd2c2809a61f&sca_upv=1&ei=a6fyZu-qM92j5NoP3LH8gAw&start=70&sa=N&sstk=AagrsugAWUHkc-5rPoMSD2B7i_SWARvG8mJu-psf12HGObKWABhJfpdX_MrQNlnysLiiXtmSQa-_d81d8IOTw_2crvnPn6Odr7CzwQ&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQ8tMDegQIBhAQ",
+            "9": "https://www.google.com/search?q=Why+you+should+eat+healthy&sca_esv=2a83cd2c2809a61f&sca_upv=1&ei=a6fyZu-qM92j5NoP3LH8gAw&start=80&sa=N&sstk=AagrsugAWUHkc-5rPoMSD2B7i_SWARvG8mJu-psf12HGObKWABhJfpdX_MrQNlnysLiiXtmSQa-_d81d8IOTw_2crvnPn6Odr7CzwQ&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQ8tMDegQIBhAS",
+            "10": "https://www.google.com/search?q=Why+you+should+eat+healthy&sca_esv=2a83cd2c2809a61f&sca_upv=1&ei=a6fyZu-qM92j5NoP3LH8gAw&start=90&sa=N&sstk=AagrsugAWUHkc-5rPoMSD2B7i_SWARvG8mJu-psf12HGObKWABhJfpdX_MrQNlnysLiiXtmSQa-_d81d8IOTw_2crvnPn6Odr7CzwQ&ved=2ahUKEwivjJXZwduIAxXdEVkFHdwYH8AQ8tMDegQIBhAU"
+        }
+    },
+    "serpapi_pagination": {
+        "current": 1,
+        "next_link": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Why+you+should+eat+healthy&start=10",
+        "next": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Why+you+should+eat+healthy&start=10",
+        "other_pages": {
+            "2": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Why+you+should+eat+healthy&start=10",
+            "3": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Why+you+should+eat+healthy&start=20",
+            "4": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Why+you+should+eat+healthy&start=30",
+            "5": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Why+you+should+eat+healthy&start=40",
+            "6": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Why+you+should+eat+healthy&start=50",
+            "7": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Why+you+should+eat+healthy&start=60",
+            "8": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Why+you+should+eat+healthy&start=70",
+            "9": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Why+you+should+eat+healthy&start=80",
+            "10": "https://serpapi.com/search.json?device=desktop&engine=google&google_domain=google.com&q=Why+you+should+eat+healthy&start=90"
+        }
+    }
+}
+
+

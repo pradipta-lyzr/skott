@@ -1,0 +1,18 @@
+# Ignore the virtual environment directory
+.venv
+
+# Ignore Python cache files
+__pycache__
+*.pyc
+*.pyo
+
+# Ignore logs and PIDs
+*.log
+*.pid
+
+# Ignore Qdrant data
+qdrant_data
+
+.env
+
+*.yaml
